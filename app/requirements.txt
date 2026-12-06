@@ -1,0 +1,14 @@
+# Streamlit Community Cloud only (Cloud reads the requirements.txt next to the entrypoint first).
+# Local training keeps using the requirements.txt in the project root.
+# CPU-only PyTorch: no CUDA download, much less memory (Cloud limit ~2.7 GB).
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.11.0+cpu
+torchvision==0.26.0+cpu
+# Same versions as the training laptop, so the saved model files load the same way
+ultralytics==8.4.190
+streamlit==1.66.1
+opencv-python-headless>=4.8
+numpy>=1.24
+pandas>=2.0
+pyyaml>=6.0
+pillow>=10.0

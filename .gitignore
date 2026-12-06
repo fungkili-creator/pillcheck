@@ -1,0 +1,31 @@
+# Whitelist: ignore everything, then allow only the app, code and the two final model files.
+# Keeps datasets, team photos, test photos, venv, runs and backups out of GitHub.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/packages.txt
+!/pyproject.toml
+!/app/
+!/src/
+!/configs/
+!/scripts/
+!/tests/
+
+!/data/
+/data/*
+!/data/lookup/
+/data/lookup/*
+!/data/lookup/drug_lookup.csv
+
+!/models/
+/models/*
+!/models/detector/
+/models/detector/*
+!/models/detector/best.pt
+!/models/classifier/
+/models/classifier/*
+!/models/classifier/efficientnet_b0_best.pt
+
+__pycache__/
+*.pyc

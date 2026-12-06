@@ -1,0 +1,33 @@
+# PillCheck runtime configuration.
+# Paths are relative to the project root (the folder that contains this "configs" folder).
+
+paths:
+  detector_weights: models/detector/best.pt            # produced by scripts/03_train_detector.py
+  classifier_weights: models/classifier/efficientnet_b0_best.pt  # produced by scripts/04_train_classifier.py
+  lookup_csv: data/lookup/drug_lookup.csv              # produced by scripts/06_build_lookup.py
+  size_profiles: models/classifier/size_profiles.json  # produced by scripts/05b_size_check.py
+
+detection:
+  conf_threshold: 0.30      # boxes below this are not counted (tuned by 03_train_detector.py: count MAE 0.18 on 1,055 test images, GPU model 2026-12-03)
+  iou_threshold: 0.50       # NMS IoU
+  containment_threshold: 0.80  # drop a box if >= 80% of it lies inside a higher-confidence box (duplicate on one pill); 1.0 = off
+  imgsz: 640                # GPU model was trained at 640
+  max_det: 500              # Dataset A has images with up to 433 pills
+  device: null              # null = auto (GPU if available)
+
+classification:
+  conf_threshold: 0.95      # top-1 probability below this -> pill labelled "Uncertain" (tune with 05_tune_thresholds.py)
+  margin_threshold: 0.00    # optional: top-1 minus top-2 probability below this -> "Uncertain"
+  novelty_threshold: 0.25   # embedding distance to nearest class prototype above this -> "Uncertain" (05_tune_thresholds.py --novelty)
+  tray_consistency_threshold: 0.5   # 07b, 19 classes: 99.8% mismatch detection, 42.1% false alarms, change from 0.35 to 0.4 to reduce false alarms
+  size_check: false         # true: a named pill whose size does not fit that pill type -> "Uncertain" (05b_size_check.py)
+  size_tolerance: 0.20      # extra margin around the trained size range (fraction); only valid at the training camera height
+  crop_padding: 0.10        # fraction of box size added around each crop before classifying
+  batch_size: 32
+  device: null
+
+app:
+  disclaimer: "For assistance only -- medication identification must be verified by a pharmacist."
+  max_image_side: 2000      # large phone photos are downscaled to this before DETECTION
+  full_res_crops: false     # true: cut pills from the full-resolution photo (09, Dec 5 model: no gain, 73% -> 71%)
+  colour_correction: false  # true: gray-world white balance (09, Dec 5 model: best guess 73% -> 70%, but pills named 30 -> 55, 0 wrong)

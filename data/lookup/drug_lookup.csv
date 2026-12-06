@@ -1,0 +1,20 @@
+class_key,ndc,drug_name,active_ingredient,strength,dosage_form,dailymed_setid,dailymed_url,verified_by,din,manufacturer
+00003-4222-16_F215F93F,00003-4222,Kombiglyze XR (saxagliptin and metformin ER),saxagliptin; metformin hydrochloride,2.5 mg / 1000 mg,extended-release tablet,,,JK 2026-11-03,,"E.R. Squibb & Sons, L.L.C."
+00093-1049-98_CE29E75F,00093-1049,Metformin Hydrochloride,metformin hydrochloride,850 mg,tablet,,,JK 2026-11-03,,"Teva Pharmaceuticals USA, Inc."
+00093-2270-34_E12D70FB,00093-2270,Amoxicillin and Clavulanate Potassium,amoxicillin; clavulanate potassium,200 mg / 28.5 mg,chewable tablet,,,DD 2026-11-03,,"Teva Pharmaceuticals USA, Inc."
+00093-4237-01_2B2D958C,00093-4237,Nadolol,nadolol,80 mg,tablet,,,DD 2026-11-03,,"Teva Pharmaceuticals USA, Inc."
+00172-3761-60_0E2D0708,00172-3761,Lisinopril,lisinopril,40 mg,tablet,,,AG 2026-11-03,,"Teva Pharmaceuticals USA, Inc."
+00172-5728-60_5821AC5D,0172-5728,Famotidine,Famotidine,20 mg,tablet,4c6f4f9e-f3f5-4ecf-9f40-887e037e8847,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c6f4f9e-f3f5-4ecf-9f40-887e037e8847,DD 2026-11-03,,"Teva Pharmaceuticals USA, Inc."
+50111-0334-01_0E300720,50111-334,Metronidazole,Metronidazole,500 mg,tablet,291a45f6-ed27-4dcc-8364-358d08623797,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=291a45f6-ed27-4dcc-8364-358d08623797,AG 2026-11-03,,"Teva Pharmaceuticals USA, Inc."
+51285-0091-58_8B2DC58E,51285-0091,Nordette-28 (levonorgestrel and ethinyl estradiol),levonorgestrel; ethinyl estradiol,0.15 mg / 0.03 mg,"tablet (28-day pack: 21 active, 7 inert)",,,FK 2026-11-03,,Teva Women's Health LLC
+51285-0690-02_852F42DA,51285-0690,Urecholine (bethanechol chloride),bethanechol chloride,10 mg,tablet,,,FK 2026-11-03,,Teva Women's Health LLC
+68180-0501-01_08240460,68180-501,Meloxicam,Meloxicam,7.5 mg,tablet,06a401f0-4380-4081-86ed-a309a25abf6b,https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=06a401f0-4380-4081-86ed-a309a25abf6b,AG 2026-11-03,,"Lupin Pharmaceuticals, Inc."
+DIN-02378620,,MAR-METFORMIN,metformin hydrochloride,500 mg,tablet,,,FK 2026-12-04,02378620,MARCAN PHARMACEUTICALS INC
+DIN-02461307,,PMS-OLMESARTAN,olmesartan medoxomil,20 mg,tablet,,,FK 2026-12-04,02461307,PHARMASCIENCE INC
+DIN-02504200,,JAMP ATORVASTATIN TABLETS,atorvastatin (atorvastatin calcium),20 mg,tablet,,,FK 2026-12-04,02504200,JAMP PHARMA CORPORATION
+DIN-02362406,,APO-TAMSULOSIN CR,tamsulosin hydrochloride,0.4 mg,extended-release tablet,,,FK 2026-12-04,02362406,APOTEX INC
+DIN-00725110,,NIFEDIPINE,nifedipine,5 mg,capsule,,,FK 2026-12-04,00725110,AA PHARMA INC
+DIN-02396327,,MAR-ALLOPURINOL,allopurinol,100 mg,tablet,,,FK 2026-12-04,02396327,MARCAN PHARMACEUTICALS INC
+DIN-02373823,,JAMP-COLCHICINE,colchicine,0.6 mg,tablet,,,FK 2026-12-04,02373823,JAMP PHARMA CORPORATION
+DIN-00559407,,TYLENOL EXTRA STRENGTH,acetaminophen,500 mg,tablet,,,FK 2026-12-04,00559407,KENVUE CANADA INC.
+DIN-01933558,,ADVIL TABLETS,ibuprofen,200 mg,tablet,,,FK 2026-12-04,01933558,HALEON CANADA ULC
